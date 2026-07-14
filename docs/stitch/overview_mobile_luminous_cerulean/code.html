@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Academic Portfolio - Overview</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#095BBF",
+                        "on-primary": "#FFFFFF",
+                        "primary-container": "#D1E4FF",
+                        "on-primary-container": "#001D36",
+                        secondary: "#545F71",
+                        "on-secondary": "#FFFFFF",
+                        tertiary: "#6D536E",
+                        "on-tertiary": "#FFFFFF",
+                        surface: "#F8F9FF",
+                        "on-surface": "#191C20",
+                        "on-surface-variant": "#43474E",
+                        "surface-container-low": "#F1F4F9",
+                        "surface-dim": "#D8DAE0",
+                        "glass-surface": "rgba(255, 255, 255, 0.7)",
+                        "glass-border": "rgba(9, 91, 191, 0.1)",
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        headline: ["Public Sans", "sans-serif"],
+                        display: ["Public Sans", "sans-serif"],
+                        body: ["Public Sans", "sans-serif"],
+                        label: ["Public Sans", "sans-serif"]
+                    },
+                    spacing: {
+                        "margin-desktop": "2rem",
+                        "margin-mobile": "1rem",
+                        "section-gap": "4rem"
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container overflow-x-hidden">
+<!-- Navigation Shell (Shared Component: TopNavBar) -->
+<nav class="fixed top-0 w-full z-50 backdrop-blur-xl bg-glass-surface dark:bg-transparent border-b border-glass-border shadow-[0_40px_80px_rgba(9,91,191,0.08)]">
+<div class="flex justify-between items-center px-4 md:px-margin-desktop py-4 max-w-[1440px] mx-auto">
+<div class="font-headline-md text-xl md:text-2xl font-bold text-primary dark:text-primary-fixed-dim">
+                Academic Portfolio
+            </div>
+<!-- Desktop Nav Links -->
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-body-md text-sm text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1" href="#">Overview</a>
+<a class="font-body-md text-sm text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">Assignments</a>
+<a class="font-body-md text-sm text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">Evidence</a>
+<a class="font-body-md text-sm text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">Rubric</a>
+<a class="font-body-md text-sm text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors" href="#">Reflection</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="material-symbols-outlined text-primary hover:opacity-80 transition-opacity" data-icon="account_circle">account_circle</button>
+<button class="hidden md:block bg-primary text-on-primary px-6 py-2 rounded-full font-medium hover:opacity-90 active:scale-95 transition-all">
+                    Contact Me
+                </button>
+<!-- Mobile Menu Trigger -->
+<button class="md:hidden material-symbols-outlined text-primary" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">menu</button>
+</div>
+</div>
+</nav>
+<!-- Mobile Navigation Menu (Overlay) -->
+<div class="hidden fixed inset-0 z-[60] bg-surface pt-20 px-6" id="mobile-menu">
+<div class="flex flex-col space-y-6 text-xl font-semibold">
+<a class="text-primary border-l-4 border-primary pl-4" href="#">Overview</a>
+<a class="text-on-surface-variant pl-4" href="#">Assignments</a>
+<a class="text-on-surface-variant pl-4" href="#">Evidence</a>
+<a class="text-on-surface-variant pl-4" href="#">Rubric</a>
+<a class="text-on-surface-variant pl-4" href="#">Reflection</a>
+<button class="absolute top-6 right-6 material-symbols-outlined text-3xl" onclick="document.getElementById('mobile-menu').classList.add('hidden')">close</button>
+</div>
+</div>
+<main class="relative pt-24 pb-20 px-4 md:px-margin-desktop max-w-[1440px] mx-auto min-h-screen">
+<!-- Background Atmospheric Element -->
+<div class="absolute top-20 right-0 -z-10 opacity-40">
+
+</div>
+<!-- Identity Section (Bento Layout) -->
+<section class="flex flex-col gap-6">
+<!-- Hero Identity Card -->
+<div class="glass-card rounded-[2.5rem] p-8 md:p-12 flex flex-col md:flex-row items-center gap-8 shadow-xl shadow-primary/5">
+<div class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-tr from-primary to-yellow-200 rounded-full blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+<img class="relative w-32 h-32 md:w-48 md:h-48 rounded-full object-cover border-4 border-white shadow-lg" data-alt="A professional high-resolution studio portrait of a young university student with a bright, confident expression. The lighting is soft and warm, reflecting a Academic Portfolio and pastel yellow color palette. The student is dressed in contemporary smart-casual attire, set against a blurred minimalist academic background that feels modern and high-end." src="https://www.gstatic.com/labs-code/stitch/stitch-placeholder-300x300.svg"/>
+</div>
+<div class="flex flex-col items-center md:items-start text-center md:text-left space-y-3">
+<span class="px-4 py-1 bg-primary-container text-on-primary-container text-xs font-bold rounded-full tracking-widest">STUDENT PORTFOLIO</span>
+<h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-on-surface">Alex Rivera</h1>
+<p class="text-lg text-on-surface-variant font-medium max-w-lg">Master of Human-Computer Interaction | 2024 Candidate</p>
+<div class="flex flex-wrap justify-center md:justify-start gap-3 mt-4">
+<div class="flex items-center gap-2 bg-white/50 px-4 py-2 rounded-xl border border-glass-border">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="verified">verified</span>
+<span class="text-xs font-bold text-secondary">ID: 9928-LX</span>
+</div>
+<div class="flex items-center gap-2 bg-white/50 px-4 py-2 rounded-xl border border-glass-border">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="location_on">location_on</span>
+<span class="text-xs font-bold text-secondary">Seattle, WA</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Stats & Quick Actions Row -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Academic Progress -->
+<div class="glass-card rounded-[2rem] p-6 flex flex-col justify-between shadow-lg">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 bg-primary/10 rounded-2xl">
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<span class="text-2xl font-bold text-primary">94%</span>
+</div>
+<div>
+<h3 class="font-bold text-on-surface">Portfolio Completion</h3>
+<div class="w-full bg-primary/10 h-2 rounded-full mt-2">
+<div class="bg-primary h-full rounded-full w-[94%]"></div>
+</div>
+</div>
+</div>
+<!-- Active Assignments -->
+<div class="glass-card rounded-[2rem] p-6 flex items-center gap-5 shadow-lg">
+<div class="p-4 bg-yellow-100 rounded-2xl">
+<span class="material-symbols-outlined text-yellow-700" data-icon="pending_actions">pending_actions</span>
+</div>
+<div>
+<h3 class="text-3xl font-extrabold text-on-surface">12</h3>
+<p class="text-sm font-medium text-on-surface-variant">Active Assignments</p>
+</div>
+</div>
+<!-- Latest Evidence -->
+<div class="glass-card rounded-[2rem] p-6 flex items-center gap-5 shadow-lg border-primary/20">
+<div class="p-4 bg-primary text-on-primary rounded-2xl shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined" data-icon="folder_zip">folder_zip</span>
+</div>
+<div>
+<h3 class="text-3xl font-extrabold text-on-surface">48</h3>
+<p class="text-sm font-medium text-on-surface-variant">Evidence Artifacts</p>
+</div>
+</div>
+</div>
+<!-- Navigation Grid - The 5 Sections -->
+<div class="grid grid-cols-1 md:grid-cols-5 gap-4 mt-4">
+<!-- Section 1: Overview (Active) -->
+<a class="group relative overflow-hidden bg-primary p-6 rounded-[2rem] shadow-xl transition-all duration-300 hover:-translate-y-1" href="#">
+<div class="flex flex-col h-full justify-between gap-8">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="dashboard">dashboard</span>
+<div>
+<h4 class="text-white font-bold text-lg">Overview</h4>
+<p class="text-primary-container text-xs opacity-80">Activity Hub</p>
+</div>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-10">
+<span class="material-symbols-outlined text-9xl" data-icon="dashboard">dashboard</span>
+</div>
+</a>
+<!-- Section 2: Assignments -->
+<a class="group relative overflow-hidden glass-card p-6 rounded-[2rem] shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-primary/30" href="#">
+<div class="flex flex-col h-full justify-between gap-8">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="assignment">assignment</span>
+<div>
+<h4 class="text-on-surface font-bold text-lg">Assignments</h4>
+<p class="text-on-surface-variant text-xs">Curriculum Tasks</p>
+</div>
+</div>
+</a>
+<!-- Section 3: Evidence -->
+<a class="group relative overflow-hidden glass-card p-6 rounded-[2rem] shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-primary/30" href="#">
+<div class="flex flex-col h-full justify-between gap-8">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="auto_stories">auto_stories</span>
+<div>
+<h4 class="text-on-surface font-bold text-lg">Evidence</h4>
+<p class="text-on-surface-variant text-xs">Work Samples</p>
+</div>
+</div>
+</a>
+<!-- Section 4: Rubric -->
+<a class="group relative overflow-hidden glass-card p-6 rounded-[2rem] shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-primary/30" href="#">
+<div class="flex flex-col h-full justify-between gap-8">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="rule">rule</span>
+<div>
+<h4 class="text-on-surface font-bold text-lg">Rubric</h4>
+<p class="text-on-surface-variant text-xs">Assessment Criteria</p>
+</div>
+</div>
+</a>
+<!-- Section 5: Reflection -->
+<a class="group relative overflow-hidden glass-card p-6 rounded-[2rem] shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1 hover:border-primary/30" href="#">
+<div class="flex flex-col h-full justify-between gap-8">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="psychology">psychology</span>
+<div>
+<h4 class="text-on-surface font-bold text-lg">Reflection</h4>
+<p class="text-on-surface-variant text-xs">Personal Insights</p>
+</div>
+</div>
+</a>
+</div>
+<!-- Focus Content: Recent Activity Asymmetric Card -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<div class="lg:col-span-2 glass-card rounded-[2.5rem] p-8 shadow-lg">
+<div class="flex justify-between items-center mb-8">
+<h2 class="text-2xl font-extrabold text-on-surface">Recent Activity</h2>
+<button class="text-primary font-bold text-sm flex items-center gap-1 hover:underline">
+                            View All <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="space-y-6">
+<!-- Activity Item 1 -->
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 bg-primary-container rounded-2xl flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="upload_file">upload_file</span>
+</div>
+<div class="flex-1 pb-4 border-b border-glass-border">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-on-surface group-hover:text-primary transition-colors">Interaction Design Prototype v2.1</h4>
+<span class="text-[10px] uppercase tracking-widest font-black text-secondary">2h ago</span>
+</div>
+<p class="text-sm text-on-surface-variant">Submitted to 'Evidence'</p>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 bg-yellow-100 rounded-2xl flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-yellow-700" data-icon="grade">grade</span>
+</div>
+<div class="flex-1 pb-4 border-b border-glass-border">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-on-surface group-hover:text-primary transition-colors">User Research Methodology</h4>
+<span class="text-[10px] uppercase tracking-widest font-black text-secondary">Yesterday</span>
+</div>
+<p class="text-sm text-on-surface-variant">Grade Posted: 98/100</p>
+</div>
+</div>
+<!-- Activity Item 3 -->
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 bg-primary/10 rounded-2xl flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="rate_review">rate_review</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-on-surface group-hover:text-primary transition-colors">Weekly Professional Reflection</h4>
+<span class="text-[10px] uppercase tracking-widest font-black text-secondary">3 days ago</span>
+</div>
+<p class="text-sm text-on-surface-variant">Reflection Journal updated</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Contextual Card: Next Milestone -->
+<div class="bg-gradient-to-br from-primary to-[#003C8F] rounded-[2.5rem] p-8 text-on-primary shadow-2xl relative overflow-hidden group">
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-white/10 rounded-full blur-2xl group-hover:bg-white/20 transition-all duration-700"></div>
+<div class="relative z-10 h-full flex flex-col justify-between">
+<div>
+<span class="text-[10px] font-black uppercase tracking-[0.2em] opacity-80">Upcoming Milestone</span>
+<h3 class="text-3xl font-extrabold mt-2 leading-tight">Final Thesis Portfolio Defense</h3>
+</div>
+<div class="space-y-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+<span class="text-sm font-medium">May 24, 2024 • 10:00 AM</span>
+</div>
+<div class="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/20">
+<p class="text-xs opacity-80 mb-2">Checklist Progress</p>
+<div class="flex items-center gap-3">
+<div class="flex-1 h-1.5 bg-white/20 rounded-full">
+<div class="bg-white h-full rounded-full w-3/4"></div>
+</div>
+<span class="text-xs font-bold">12/16</span>
+</div>
+</div>
+<button class="w-full bg-white text-primary font-bold py-4 rounded-2xl active:scale-95 transition-transform">
+                                View Submission Details
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full py-section-gap bg-surface-container-low dark:bg-surface-dim border-t border-glass-border">
+<div class="flex flex-col md:flex-row justify-between items-center px-4 md:px-margin-desktop space-y-4 md:space-y-0 max-w-[1440px] mx-auto">
+<div class="font-headline-md text-xl text-primary dark:text-primary-fixed-dim font-bold">
+                Academic Portfolio
+            </div>
+<div class="flex space-x-6">
+<a class="font-label-caps text-xs tracking-widest text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">LinkedIn</a>
+<a class="font-label-caps text-xs tracking-widest text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Instagram</a>
+<a class="font-label-caps text-xs tracking-widest text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors" href="#">Institutional Credits</a>
+</div>
+<p class="font-label-caps text-[10px] tracking-wider text-on-surface-variant opacity-60">
+                © 2024 Institutional Portfolio. All rights reserved.
+            </p>
+</div>
+</footer>
+<!-- Floating Action Button (FAB) - Localized to Overview for Quick Add -->
+<button class="fixed bottom-6 right-6 w-16 h-16 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-90 transition-all z-50 animate-float">
+<span class="material-symbols-outlined text-3xl" data-icon="add">add</span>
+</button>
+<script>
+        // Micro-interaction for smooth scrolling and simple state management
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Basic toggle for mobile menu focus
+        const menuBtn = document.querySelector('[data-icon="menu"]');
+        const closeBtn = document.querySelector('[data-icon="close"]');
+        const menu = document.getElementById('mobile-menu');
+
+        menuBtn?.addEventListener('click', () => {
+            menu.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        });
+
+        closeBtn?.addEventListener('click', () => {
+            menu.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        });
+    </script>
+</body></html>

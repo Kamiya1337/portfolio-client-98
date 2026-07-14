@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rubric - Academic Portfolio</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#dfeaef",
+                    "primary-fixed-dim": "#adc6ff",
+                    "glass-border": "rgba(255, 255, 255, 0.6)",
+                    "surface-variant": "#d9e4e9",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#095bbf",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#c5d7e4",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#d8e2ff",
+                    "surface-dim": "#d1dce0",
+                    "on-surface-variant": "#424753",
+                    "glass-surface": "rgba(255, 255, 255, 0.4)",
+                    "tertiary": "#364651",
+                    "on-secondary-fixed-variant": "#494737",
+                    "inverse-primary": "#adc6ff",
+                    "on-secondary-fixed": "#1d1c0e",
+                    "on-primary-container": "#c3d4ff",
+                    "inverse-on-surface": "#e7f3f7",
+                    "primary": "#00418f",
+                    "surface": "#f1fbff",
+                    "secondary-fixed-dim": "#cac7b2",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#384953",
+                    "secondary-fixed": "#e7e3cd",
+                    "surface-container": "#e4f0f4",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#656351",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#4d5e69",
+                    "secondary-container": "#e4e0ca",
+                    "secondary": "#615f4d",
+                    "outline-variant": "#c2c6d5",
+                    "tertiary-fixed-dim": "#b7c9d5",
+                    "outline": "#727784",
+                    "surface-bright": "#f1fbff",
+                    "on-primary-fixed": "#001a41",
+                    "primary-container": "#0058bc",
+                    "error": "#ba1a1a",
+                    "on-error": "#ffffff",
+                    "luminous-glow": "#B3E5FC",
+                    "inverse-surface": "#283236",
+                    "on-tertiary-fixed": "#0c1d27",
+                    "surface-container-highest": "#d9e4e9",
+                    "background": "#f1fbff",
+                    "tertiary-fixed": "#d3e5f2",
+                    "on-surface": "#131d21",
+                    "on-background": "#131d21",
+                    "on-primary-fixed-variant": "#004494",
+                    "deep-ink": "#2D3436",
+                    "surface-container-low": "#eaf5fa"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-desktop": "80px",
+                    "section-gap": "120px",
+                    "margin-mobile": "20px",
+                    "container-max": "1440px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Manrope"],
+                    "button-text": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-lg": ["Manrope"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "button-text": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: var(--glass-surface);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-rubric-card {
+            box-shadow: 0 40px 80px rgba(9, 91, 191, 0.1);
+        }
+        .atmospheric-blur {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, #B3E5FC 0%, rgba(179, 229, 252, 0) 70%);
+            filter: blur(60px);
+            z-index: -1;
+            opacity: 0.4;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen font-body-md overflow-x-hidden">
+<!-- Atmospheric Elements -->
+<div class="atmospheric-blur top-[-10%] left-[-20%] animate-pulse"></div>
+<div class="atmospheric-blur bottom-[10%] right-[-20%]"></div>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 backdrop-blur-xl bg-glass-surface border-b border-glass-border shadow-[0_40px_80px_rgba(9,91,191,0.08)] flex justify-between items-center px-5 py-4 max-w-container-max mx-auto md:px-margin-desktop">
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md font-bold text-primary">Academic Portfolio</span>
+</div>
+<!-- Mobile Nav Actions -->
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary text-2xl hover:opacity-80 transition-opacity">account_circle</button>
+<button class="md:hidden material-symbols-outlined text-primary text-2xl" id="mobile-menu-trigger">menu</button>
+</div>
+</nav>
+<!-- Sub-navigation (Specific to Rubric Context) -->
+<div class="fixed top-[72px] w-full z-40 bg-surface-container-low/80 backdrop-blur-md border-b border-glass-border overflow-x-auto no-scrollbar">
+<div class="flex whitespace-nowrap px-5 py-3 gap-6">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Overview</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Assignments</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Evidence</a>
+<a class="font-body-md text-body-md text-primary border-b-2 border-primary pb-1" href="#">Rubric</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Reflection</a>
+</div>
+</div>
+<main class="pt-[140px] pb-24 px-5 max-w-md mx-auto">
+<!-- Readiness Score Hero -->
+<section class="text-center mb-10">
+<span class="font-label-caps text-label-caps text-primary mb-2 block uppercase tracking-widest">Performance Metric</span>
+<h1 class="font-headline-lg text-headline-lg-mobile text-deep-ink mb-6">Readiness Score</h1>
+<div class="relative inline-flex items-center justify-center p-8 glass-card rounded-full aspect-square w-48 mx-auto active-rubric-card">
+<div class="absolute inset-0 rounded-full border-4 border-primary/10"></div>
+<div class="absolute inset-0 rounded-full border-4 border-primary border-t-transparent animate-spin-slow" style="animation-duration: 8s;"></div>
+<div class="text-center">
+<div class="font-display-lg text-display-lg-mobile text-primary">94</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">OPTIMAL</div>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-6 px-4">
+                Your portfolio currently meets 94% of the institutional readiness standards. Focus on "Digital Literacy" to reach perfection.
+            </p>
+</section>
+<!-- Criteria List -->
+<section class="space-y-4">
+<h2 class="font-label-caps text-label-caps text-on-surface-variant mb-4 px-2">EVALUATION CRITERIA</h2>
+<!-- Criterion 1: Expandable Glass Card -->
+<div class="glass-card rounded-lg p-5 transition-all duration-300" onclick="toggleCriterion(this)">
+<div class="flex justify-between items-center cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">architecture</span>
+</div>
+<div>
+<h3 class="font-button-text text-button-text text-on-surface">Conceptual Clarity</h3>
+<div class="flex gap-1 mt-1">
+<div class="w-2 h-1 bg-primary rounded-full"></div>
+<div class="w-2 h-1 bg-primary rounded-full"></div>
+<div class="w-2 h-1 bg-primary rounded-full"></div>
+<div class="w-2 h-1 bg-primary/20 rounded-full"></div>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300 arrow-icon">expand_more</span>
+</div>
+<div class="hidden mt-6 pt-4 border-t border-glass-border text-content">
+<p class="font-body-md text-on-surface-variant mb-4">The degree to which the student demonstrates a coherent understanding of core theoretical frameworks across all submissions.</p>
+<div class="space-y-2">
+<div class="flex justify-between font-label-caps text-[10px] text-on-surface-variant">
+<span>PROFICIENCY LEVEL</span>
+<span class="text-primary">DISTINCTION</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[85%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Criterion 2 -->
+<div class="glass-card rounded-lg p-5 transition-all duration-300" onclick="toggleCriterion(this)">
+<div class="flex justify-between items-center cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">analytics</span>
+</div>
+<div>
+<h3 class="font-button-text text-button-text text-on-surface">Evidence Quality</h3>
+<div class="flex gap-1 mt-1">
+<div class="w-2 h-1 bg-primary rounded-full"></div>
+<div class="w-2 h-1 bg-primary rounded-full"></div>
+<div class="w-2 h-1 bg-primary rounded-full"></div>
+<div class="w-2 h-1 bg-primary rounded-full"></div>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300 arrow-icon">expand_more</span>
+</div>
+<div class="hidden mt-6 pt-4 border-t border-glass-border text-content">
+<p class="font-body-md text-on-surface-variant mb-4">Validation of claims through diverse artifacts including technical reports, peer reviews, and performance logs.</p>
+<div class="p-3 bg-primary/5 rounded-md border border-primary/10 italic font-body-md text-[14px]">
+                        "Outstanding variety in evidence types; particularly impressed by the integration of real-world analytics."
+                    </div>
+</div>
+</div>
+<!-- Criterion 3: Focused for growth -->
+<div class="glass-card rounded-lg p-5 border-primary/30 bg-primary/[0.02] active-rubric-card" onclick="toggleCriterion(this)">
+<div class="flex justify-between items-center cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-error/10 flex items-center justify-center text-error">
+<span class="material-symbols-outlined">data_usage</span>
+</div>
+<div>
+<h3 class="font-button-text text-button-text text-on-surface">Digital Literacy</h3>
+<div class="flex gap-1 mt-1">
+<div class="w-2 h-1 bg-error rounded-full"></div>
+<div class="w-2 h-1 bg-error/20 rounded-full"></div>
+<div class="w-2 h-1 bg-error/20 rounded-full"></div>
+<div class="w-2 h-1 bg-error/20 rounded-full"></div>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300 arrow-icon">expand_more</span>
+</div>
+<div class="hidden mt-6 pt-4 border-t border-glass-border text-content">
+<div class="p-4 bg-error-container/20 rounded-lg border border-error/20 mb-4">
+<p class="font-button-text text-on-error-container text-[14px] flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">priority_high</span> 
+                            Immediate attention required
+                        </p>
+<p class="font-body-md text-on-surface-variant mt-2 text-[14px]">Ensure all interactive elements follow WCAG 2.1 accessibility guidelines and manifest meta-tag documentation.</p>
+</div>
+<button class="w-full py-3 bg-primary text-on-primary rounded-full font-button-text text-button-text transition-transform active:scale-95">Update Documentation</button>
+</div>
+</div>
+<!-- Criterion 4 -->
+<div class="glass-card rounded-lg p-5 transition-all duration-300" onclick="toggleCriterion(this)">
+<div class="flex justify-between items-center cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">auto_stories</span>
+</div>
+<div>
+<h3 class="font-button-text text-button-text text-on-surface">Narrative Flow</h3>
+<div class="flex gap-1 mt-1">
+<div class="w-2 h-1 bg-primary rounded-full"></div>
+<div class="w-2 h-1 bg-primary rounded-full"></div>
+<div class="w-2 h-1 bg-primary rounded-full"></div>
+<div class="w-2 h-1 bg-primary/20 rounded-full"></div>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300 arrow-icon">expand_more</span>
+</div>
+<div class="hidden mt-6 pt-4 border-t border-glass-border text-content">
+<p class="font-body-md text-on-surface-variant">Evaluates the logical progression and storytelling quality of the professional journey presented within the portfolio.</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="mt-12 mb-8">
+<div class="p-6 rounded-xl bg-primary text-on-primary shadow-xl flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-4xl mb-3">verified</span>
+<h2 class="font-headline-md text-2xl mb-2">Request Final Review</h2>
+<p class="text-on-primary/80 text-sm mb-6 px-4">Once you address the Digital Literacy items, your portfolio will be ready for official submission.</p>
+<button class="w-full bg-white text-primary py-4 rounded-full font-button-text text-button-text transition-transform active:scale-95 shadow-lg">Submit for Evaluation</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 bg-surface-container-low border-t border-glass-border mt-12">
+<div class="px-5 flex flex-col items-center space-y-6">
+<span class="font-headline-md text-headline-md text-primary">Academic Portfolio</span>
+<div class="flex gap-6">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Credits</a>
+</div>
+<p class="font-label-caps text-label-caps text-on-surface-variant text-[10px] opacity-60">© 2024 INSTITUTIONAL PORTFOLIO. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+<!-- Bottom Navigation Shell (Mobile Only) -->
+<div class="fixed bottom-0 w-full z-50 bg-glass-surface backdrop-blur-xl border-t border-glass-border md:hidden flex justify-around py-3 px-2">
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-caps text-[10px]">Overview</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">assignment</span>
+<span class="font-label-caps text-[10px]">Work</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">fact_check</span>
+<span class="font-label-caps text-[10px]">Rubric</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined">psychology</span>
+<span class="font-label-caps text-[10px]">Growth</span>
+</button>
+</div>
+<script>
+        function toggleCriterion(card) {
+            const content = card.querySelector('.text-content');
+            const icon = card.querySelector('.arrow-icon');
+            
+            // Toggle visibility
+            const isHidden = content.classList.contains('hidden');
+            
+            // Close others (Optional, but clean)
+            document.querySelectorAll('.text-content').forEach(el => el.classList.add('hidden'));
+            document.querySelectorAll('.arrow-icon').forEach(el => el.style.transform = 'rotate(0deg)');
+            
+            if (isHidden) {
+                content.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+                card.classList.add('active-rubric-card');
+            } else {
+                content.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+                card.classList.remove('active-rubric-card');
+            }
+        }
+
+        // Lightweight interaction for score pulse
+        document.addEventListener('DOMContentLoaded', () => {
+            const scoreContainer = document.querySelector('.active-rubric-card');
+            if(scoreContainer) {
+                scoreContainer.addEventListener('touchstart', () => {
+                    scoreContainer.style.transform = 'scale(0.98)';
+                });
+                scoreContainer.addEventListener('touchend', () => {
+                    scoreContainer.style.transform = 'scale(1)';
+                });
+            }
+        });
+    </script>
+</body></html>

@@ -1,0 +1,50 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        ivory: '#F1FBFF',
+        paper: '#FFFFFF',
+        taupe: '#D3E5F2',
+        beige: '#E7E3CD',
+        charcoal: '#131D21',
+        obsidian: '#001A41',
+        'dark-surface': '#00418F',
+        'muted-dark': '#424753',
+        'muted-light': '#E7F3F7',
+        'border-light': 'rgba(0, 65, 143, 0.14)',
+        'border-dark': 'rgba(255, 255, 255, 0.45)',
+        surface: '#F1FBFF',
+        'surface-container': '#E4F0F4',
+        'surface-container-low': '#EAF5FA',
+        'surface-container-high': '#DFEAEF',
+        'surface-container-highest': '#D9E4E9',
+        primary: '#00418F',
+        'primary-container': '#0058BC',
+        'primary-fixed': '#D8E2FF',
+        'primary-fixed-dim': '#ADC6FF',
+        'on-surface': '#131D21',
+        'on-surface-variant': '#424753',
+        'deep-ink': '#2D3436',
+        'glass-surface': 'rgba(255, 255, 255, 0.48)',
+        'glass-border': 'rgba(255, 255, 255, 0.72)',
+        'luminous-glow': '#B3E5FC',
+        outline: '#727784',
+      },
+      fontFamily: {
+        sans: ['Manrope', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        display: ['Playfair Display', 'Georgia', 'serif'],
+      },
+      spacing: {
+        sidebar: '0px',
+        'section-gap': '8rem',
+      },
+      boxShadow: {
+        glass: '0 40px 90px rgba(9, 91, 191, 0.08)',
+        glow: '0 28px 80px rgba(0, 88, 188, 0.16)',
+      },
+    },
+  },
+  plugins: [],
+};

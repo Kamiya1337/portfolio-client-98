@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rubric | Academic Portfolio</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#dfeaef",
+                    "primary-fixed-dim": "#adc6ff",
+                    "glass-border": "rgba(255, 255, 255, 0.6)",
+                    "surface-variant": "#d9e4e9",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#095bbf",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#c5d7e4",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#d8e2ff",
+                    "surface-dim": "#d1dce0",
+                    "on-surface-variant": "#424753",
+                    "glass-surface": "rgba(255, 255, 255, 0.4)",
+                    "tertiary": "#364651",
+                    "on-secondary-fixed-variant": "#494737",
+                    "inverse-primary": "#adc6ff",
+                    "on-secondary-fixed": "#1d1c0e",
+                    "on-primary-container": "#c3d4ff",
+                    "inverse-on-surface": "#e7f3f7",
+                    "primary": "#00418f",
+                    "surface": "#f1fbff",
+                    "secondary-fixed-dim": "#cac7b2",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#384953",
+                    "secondary-fixed": "#e7e3cd",
+                    "surface-container": "#e4f0f4",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#656351",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#4d5e69",
+                    "secondary-container": "#e4e0ca",
+                    "secondary": "#615f4d",
+                    "outline-variant": "#c2c6d5",
+                    "tertiary-fixed-dim": "#b7c9d5",
+                    "outline": "#727784",
+                    "surface-bright": "#f1fbff",
+                    "on-primary-fixed": "#001a41",
+                    "primary-container": "#0058bc",
+                    "error": "#ba1a1a",
+                    "on-error": "#ffffff",
+                    "luminous-glow": "#B3E5FC",
+                    "inverse-surface": "#283236",
+                    "on-tertiary-fixed": "#0c1d27",
+                    "surface-container-highest": "#d9e4e9",
+                    "background": "#f1fbff",
+                    "tertiary-fixed": "#d3e5f2",
+                    "on-surface": "#131d21",
+                    "on-background": "#131d21",
+                    "on-primary-fixed-variant": "#004494",
+                    "deep-ink": "#2D3436",
+                    "surface-container-low": "#eaf5fa"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-desktop": "80px",
+                    "section-gap": "120px",
+                    "margin-mobile": "20px",
+                    "container-max": "1440px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Manrope"],
+                    "button-text": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-lg": ["Manrope"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "button-text": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            border-radius: 2rem;
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            box-shadow: 0 40px 80px rgba(9, 91, 191, 0.08);
+        }
+        .atmospheric-blur {
+            position: fixed;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(179, 229, 252, 0.3) 0%, rgba(255, 255, 255, 0) 70%);
+            filter: blur(80px);
+            z-index: -1;
+            pointer-events: none;
+        }
+        .progress-ring__circle {
+            transition: stroke-dashoffset 0.8s ease-in-out;
+            transform: rotate(-90deg);
+            transform-origin: 50% 50%;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen overflow-x-hidden selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Atmospheric Elements -->
+<div class="atmospheric-blur top-[-10%] right-[-10%]"></div>
+<div class="atmospheric-blur bottom-[-20%] left-[-10%] opacity-60"></div>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 backdrop-blur-xl bg-glass-surface border-b border-glass-border shadow-[0_40px_80px_rgba(9,91,191,0.08)]">
+<div class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary">
+                Academic Portfolio
+            </div>
+<div class="hidden md:flex space-x-8">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Overview</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Assignments</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Evidence</a>
+<a class="font-body-md text-body-md text-primary border-b-2 border-primary pb-1" href="#">Rubric</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Reflection</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="font-button-text text-button-text bg-primary text-on-primary px-6 py-2 rounded-full hover:opacity-80 transition-opacity active:scale-95 duration-300">
+                    Contact Me
+                </button>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-80 transition-opacity" data-icon="account_circle">account_circle</span>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Header Section -->
+<header class="mb-16 md:mb-24 max-w-3xl">
+<span class="font-label-caps text-label-caps text-primary bg-primary-fixed px-3 py-1 rounded-full inline-block mb-4">ACADEMIC STANDARDS</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-6 leading-tight">Assessment Matrix &amp; Mastery Insights</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                A quantitative breakdown of pedagogical excellence across core competencies. This rubric serves as a living document of intellectual evolution and creative precision.
+            </p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Matrix Container -->
+<div class="lg:col-span-8 space-y-6">
+<!-- Assessment Matrix Row 1: Conceptual Rigor -->
+<div class="glass-card p-8 group">
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Conceptual Rigor</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Depth of theoretical application and originality.</p>
+</div>
+<div class="text-right">
+<span class="font-label-caps text-label-caps text-primary">CURRENT LEVEL</span>
+<div class="font-headline-md text-headline-md text-primary">Mastery</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+<div class="p-4 rounded-xl border border-primary bg-primary-container/10">
+<span class="font-label-caps text-label-caps text-primary mb-2 block">MASTERY</span>
+<p class="text-sm text-on-surface opacity-80 leading-relaxed">Synthesis of diverse frameworks with novel insights that challenge existing paradigms.</p>
+</div>
+<div class="p-4 rounded-xl border border-glass-border bg-white/20 opacity-50">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">PROFICIENT</span>
+<p class="text-sm text-on-surface opacity-80 leading-relaxed">Solid application of theory with consistent logical structures and clear arguments.</p>
+</div>
+<div class="p-4 rounded-xl border border-glass-border bg-white/20 opacity-50">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">DEVELOPING</span>
+<p class="text-sm text-on-surface opacity-80 leading-relaxed">Basic understanding of core concepts with occasional gaps in theoretical links.</p>
+</div>
+<div class="p-4 rounded-xl border border-glass-border bg-white/20 opacity-50">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">EMERGING</span>
+<p class="text-sm text-on-surface opacity-80 leading-relaxed">Initial engagement with materials requiring significant expansion of depth.</p>
+</div>
+</div>
+</div>
+<!-- Row 2: Visual Poetics -->
+<div class="glass-card p-8 group">
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Visual Poetics</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Aesthetic harmony, balance, and evocative communication.</p>
+</div>
+<div class="text-right">
+<span class="font-label-caps text-label-caps text-primary">CURRENT LEVEL</span>
+<div class="font-headline-md text-headline-md text-primary">Mastery</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+<div class="p-4 rounded-xl border border-primary bg-primary-container/10">
+<span class="font-label-caps text-label-caps text-primary mb-2 block">MASTERY</span>
+<p class="text-sm text-on-surface opacity-80 leading-relaxed">Transcends functional design to create emotive, ethereal experiences through light and space.</p>
+</div>
+<div class="p-4 rounded-xl border border-glass-border bg-white/20 opacity-50">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">PROFICIENT</span>
+<p class="text-sm text-on-surface opacity-80 leading-relaxed">Clear visual hierarchy and sophisticated use of color and typography systems.</p>
+</div>
+<div class="p-4 rounded-xl border border-glass-border bg-white/20 opacity-50">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">DEVELOPING</span>
+<p class="text-sm text-on-surface opacity-80 leading-relaxed">Adequate visual execution with some inconsistency in brand application.</p>
+</div>
+<div class="p-4 rounded-xl border border-glass-border bg-white/20 opacity-50">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">EMERGING</span>
+<p class="text-sm text-on-surface opacity-80 leading-relaxed">Functional layout that meets basic requirements without stylistic distinction.</p>
+</div>
+</div>
+</div>
+<!-- Row 3: Digital Literacy -->
+<div class="glass-card p-8 group">
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Digital Literacy</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Technical proficiency and innovative tool utilization.</p>
+</div>
+<div class="text-right">
+<span class="font-label-caps text-label-caps text-primary">CURRENT LEVEL</span>
+<div class="font-headline-md text-headline-md text-primary">Mastery</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+<div class="p-4 rounded-xl border border-primary bg-primary-container/10">
+<span class="font-label-caps text-label-caps text-primary mb-2 block">MASTERY</span>
+<p class="text-sm text-on-surface opacity-80 leading-relaxed">Advanced mastery of complex digital systems and experimental technology integration.</p>
+</div>
+<div class="p-4 rounded-xl border border-glass-border bg-white/20 opacity-50">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">PROFICIENT</span>
+<p class="text-sm text-on-surface opacity-80 leading-relaxed">Fluent use of standard industry tools with efficient workflow management.</p>
+</div>
+<div class="p-4 rounded-xl border border-glass-border bg-white/20 opacity-50">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">DEVELOPING</span>
+<p class="text-sm text-on-surface opacity-80 leading-relaxed">Growing technical skills but requires guidance for advanced implementation.</p>
+</div>
+<div class="p-4 rounded-xl border border-glass-border bg-white/20 opacity-50">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">EMERGING</span>
+<p class="text-sm text-on-surface opacity-80 leading-relaxed">Initial grasp of necessary software and digital collaborative platforms.</p>
+</div>
+</div>
+</div>
+<!-- Row 4: Reflective Depth -->
+<div class="glass-card p-8 group">
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Reflective Depth</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Capacity for metacognition and critical self-evaluation.</p>
+</div>
+<div class="text-right">
+<span class="font-label-caps text-label-caps text-primary">CURRENT LEVEL</span>
+<div class="font-headline-md text-headline-md text-primary">Mastery</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+<div class="p-4 rounded-xl border border-primary bg-primary-container/10">
+<span class="font-label-caps text-label-caps text-primary mb-2 block">MASTERY</span>
+<p class="text-sm text-on-surface opacity-80 leading-relaxed">Radical transparency and profound awareness of personal creative trajectory.</p>
+</div>
+<div class="p-4 rounded-xl border border-glass-border bg-white/20 opacity-50">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">PROFICIENT</span>
+<p class="text-sm text-on-surface opacity-80 leading-relaxed">Thoughtful analysis of process with clear identification of successes and growth areas.</p>
+</div>
+<div class="p-4 rounded-xl border border-glass-border bg-white/20 opacity-50">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">DEVELOPING</span>
+<p class="text-sm text-on-surface opacity-80 leading-relaxed">Descriptive reflection that identifies basic components of the learning journey.</p>
+</div>
+<div class="p-4 rounded-xl border border-glass-border bg-white/20 opacity-50">
+<span class="font-label-caps text-label-caps text-on-surface-variant mb-2 block">EMERGING</span>
+<p class="text-sm text-on-surface opacity-80 leading-relaxed">Surface-level summary of tasks without deep critical engagement.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Sidebar Content -->
+<aside class="lg:col-span-4 sticky top-32 space-y-8">
+<!-- Readiness Gauge -->
+<div class="glass-card p-10 text-center relative overflow-hidden">
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-primary-container/20 rounded-full blur-3xl"></div>
+<h3 class="font-label-caps text-label-caps text-on-surface-variant mb-8">PORTFOLIO READINESS</h3>
+<div class="relative inline-flex items-center justify-center">
+<svg class="w-48 h-48">
+<circle class="text-surface-container-high" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary progress-ring__circle" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-dasharray="552.92" stroke-dashoffset="0" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute flex flex-col items-center">
+<span class="font-display-lg text-headline-lg text-primary">100%</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">COMPLETE</span>
+</div>
+</div>
+<div class="mt-8 space-y-4">
+<div class="flex items-center space-x-3 text-left">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="check_circle">check_circle</span>
+<p class="text-sm text-on-surface font-semibold">All Criteria at Mastery</p>
+</div>
+<div class="flex items-center space-x-3 text-left">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="check_circle">check_circle</span>
+<p class="text-sm text-on-surface font-semibold">Evidence Verified</p>
+</div>
+<div class="flex items-center space-x-3 text-left">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="check_circle">check_circle</span>
+<p class="text-sm text-on-surface font-semibold">Reflection Validated</p>
+</div>
+</div>
+<button class="w-full mt-10 font-button-text text-button-text bg-primary text-on-primary py-4 rounded-full shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all">
+                        Generate Final Report
+                    </button>
+</div>
+<!-- Quick Stats -->
+<div class="glass-card p-8">
+<h4 class="font-label-caps text-label-caps text-on-surface-variant mb-6">SUMMARY INSIGHTS</h4>
+<div class="space-y-6">
+<div class="flex justify-between items-end border-b border-glass-border pb-4">
+<div>
+<p class="text-sm text-on-surface-variant">Average Proficiency</p>
+<p class="font-headline-md text-[24px] text-primary">4.0 / 4.0</p>
+</div>
+<span class="material-symbols-outlined text-primary-fixed-dim" data-icon="trending_up">trending_up</span>
+</div>
+<div class="flex justify-between items-end border-b border-glass-border pb-4">
+<div>
+<p class="text-sm text-on-surface-variant">Milestones Achieved</p>
+<p class="font-headline-md text-[24px] text-primary">12 / 12</p>
+</div>
+<span class="material-symbols-outlined text-primary-fixed-dim" data-icon="workspace_premium">workspace_premium</span>
+</div>
+</div>
+</div>
+<!-- Visual Asset / Contextual Image -->
+<div class="rounded-xl overflow-hidden aspect-square shadow-xl">
+<div class="w-full h-full bg-cover bg-center" data-alt="A sophisticated macro photograph of light refracting through a crystal prism onto a minimalist white surface. The colors are subtle cerulean and soft luminous blues. The composition is clean, airy, and high-end editorial, evoking a sense of clarity and intellectual depth in a professional academic portfolio setting." style="background-image: url('https://www.gstatic.com/labs-code/stitch/stitch-placeholder-300x300.svg')"></div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap border-t border-glass-border bg-surface-container-low">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop space-y-4 md:space-y-0 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-primary">
+                Academic Portfolio
+            </div>
+<div class="flex space-x-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Institutional Credits</a>
+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant opacity-60">
+                © 2024 Institutional Portfolio. All rights reserved.
+            </div>
+</div>
+</footer>
+<script>
+        // Micro-interaction for the progress circle animation on load
+        window.addEventListener('DOMContentLoaded', () => {
+            const circle = document.querySelector('.progress-ring__circle');
+            const radius = circle.r.baseVal.value;
+            const circumference = radius * 2 * Math.PI;
+            
+            circle.style.strokeDasharray = `${circumference} ${circumference}`;
+            circle.style.strokeDashoffset = circumference;
+
+            // Trigger animation after a small delay
+            setTimeout(() => {
+                circle.style.strokeDashoffset = 0;
+            }, 500);
+        });
+
+        // Atmospheric mouse follow effect for subtle glow
+        document.addEventListener('mousemove', (e) => {
+            const glow = document.querySelector('.atmospheric-blur');
+            const x = e.clientX;
+            const y = e.clientY;
+            
+            // Subtly shift the top glow relative to mouse
+            glow.style.transform = `translate(${(x - window.innerWidth/2) * 0.05}px, ${(y - window.innerHeight/2) * 0.05}px)`;
+        });
+    </script>
+</body></html>

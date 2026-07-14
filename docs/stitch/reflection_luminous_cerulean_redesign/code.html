@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reflection | Academic Portfolio</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#dfeaef",
+                    "primary-fixed-dim": "#adc6ff",
+                    "glass-border": "rgba(255, 255, 255, 0.6)",
+                    "surface-variant": "#d9e4e9",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#095bbf",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#c5d7e4",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#d8e2ff",
+                    "surface-dim": "#d1dce0",
+                    "on-surface-variant": "#424753",
+                    "glass-surface": "rgba(255, 255, 255, 0.4)",
+                    "tertiary": "#364651",
+                    "on-secondary-fixed-variant": "#494737",
+                    "inverse-primary": "#adc6ff",
+                    "on-secondary-fixed": "#1d1c0e",
+                    "on-primary-container": "#c3d4ff",
+                    "inverse-on-surface": "#e7f3f7",
+                    "primary": "#00418f",
+                    "surface": "#f1fbff",
+                    "secondary-fixed-dim": "#cac7b2",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#384953",
+                    "secondary-fixed": "#e7e3cd",
+                    "surface-container": "#e4f0f4",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#656351",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#4d5e69",
+                    "secondary-container": "#e4e0ca",
+                    "secondary": "#615f4d",
+                    "outline-variant": "#c2c6d5",
+                    "tertiary-fixed-dim": "#b7c9d5",
+                    "outline": "#727784",
+                    "surface-bright": "#f1fbff",
+                    "on-primary-fixed": "#001a41",
+                    "primary-container": "#0058bc",
+                    "error": "#ba1a1a",
+                    "on-error": "#ffffff",
+                    "luminous-glow": "#B3E5FC",
+                    "inverse-surface": "#283236",
+                    "on-tertiary-fixed": "#0c1d27",
+                    "surface-container-highest": "#d9e4e9",
+                    "background": "#f1fbff",
+                    "tertiary-fixed": "#d3e5f2",
+                    "on-surface": "#131d21",
+                    "on-background": "#131d21",
+                    "on-primary-fixed-variant": "#004494",
+                    "deep-ink": "#2D3436",
+                    "surface-container-low": "#eaf5fa"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-desktop": "80px",
+                    "section-gap": "120px",
+                    "margin-mobile": "20px",
+                    "container-max": "1440px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Manrope"],
+                    "button-text": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-lg": ["Manrope"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "button-text": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+        .ambient-glow {
+            box-shadow: 0 40px 80px rgba(9, 91, 191, 0.08);
+        }
+        body {
+            background-color: #f1fbff;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(179, 229, 252, 0.3) 0, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(173, 198, 255, 0.3) 0, transparent 50%);
+            min-height: 100vh;
+        }
+        .editorial-offset {
+            padding-left: clamp(20px, 15vw, 160px);
+        }
+        .line-accent {
+            height: 1px;
+            background: linear-gradient(90deg, #00418f 0%, transparent 100%);
+            width: 80px;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 backdrop-blur-xl bg-glass-surface border-b border-glass-border shadow-[0_40px_80px_rgba(9,91,191,0.08)]">
+<div class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary">
+                Academic Portfolio
+            </div>
+<div class="hidden md:flex space-x-8 items-center">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:opacity-80" href="#">Overview</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:opacity-80" href="#">Assignments</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:opacity-80" href="#">Evidence</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:opacity-80" href="#">Rubric</a>
+<a class="font-body-md text-body-md text-primary border-b-2 border-primary pb-1" href="#">Reflection</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="bg-primary text-on-primary font-button-text text-button-text px-6 py-2 rounded-full hover:opacity-90 active:scale-95 transition-all">
+                    Contact Me
+                </button>
+<span class="material-symbols-outlined text-primary text-3xl cursor-pointer">account_circle</span>
+</div>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="pt-32 pb-section-gap max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Hero Header Section -->
+<header class="editorial-offset mb-24">
+<div class="mb-6 flex items-center gap-4">
+<span class="font-label-caps text-label-caps text-primary tracking-widest">CURATED INSIGHTS</span>
+<div class="line-accent"></div>
+</div>
+<h1 class="font-display-lg text-display-lg md:text-display-lg text-on-surface max-w-4xl leading-tight mb-8">
+                Reflections on the <br/><span class="italic font-light text-primary">Luminous Journey</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                An editorial synthesis of academic growth, intellectual obstacles, and the strategic path forward within the professional landscape.
+            </p>
+</header>
+<!-- Bento Grid / Asymmetric Layout for Reflection Content -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Key Learnings (Glass Card) -->
+<section class="md:col-span-8 glass-card p-8 md:p-12 rounded-lg ambient-glow flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary-container mb-6 text-4xl">lightbulb</span>
+<h2 class="font-headline-lg text-headline-lg mb-6">Key Learnings</h2>
+<div class="space-y-6">
+<div class="group border-l-2 border-primary-fixed-dim pl-6 py-2">
+<h3 class="font-headline-md text-headline-md mb-2">Theoretical Mastery</h3>
+<p class="text-on-surface-variant leading-relaxed">Synthesis of complex frameworks into actionable strategies, prioritizing conceptual clarity and architectural integrity in every project phase.</p>
+</div>
+<div class="group border-l-2 border-primary-fixed-dim pl-6 py-2">
+<h3 class="font-headline-md text-headline-md mb-2">Systems Thinking</h3>
+<p class="text-on-surface-variant leading-relaxed">Developing an awareness of interconnected variables, ensuring that individual components contribute seamlessly to the global objective.</p>
+</div>
+</div>
+</div>
+<div class="mt-12">
+<img class="w-full h-64 object-cover rounded-lg" data-alt="A serene and minimalist office space with high-end designer furniture, flooded with soft blue morning light. The atmosphere is quiet and professional, reflecting a place of deep thought and intellectual synthesis. The aesthetic matches a premium light-mode digital editorial." src="https://www.gstatic.com/labs-code/stitch/stitch-placeholder-300x300.svg"/>
+</div>
+</section>
+<!-- Challenges & Overcoming -->
+<section class="md:col-span-4 flex flex-col gap-gutter">
+<div class="glass-card p-8 rounded-lg flex-1 border-primary-fixed-dim bg-opacity-60">
+<span class="material-symbols-outlined text-error mb-4">analytics</span>
+<h2 class="font-headline-md text-headline-md mb-4">Challenges</h2>
+<p class="text-on-surface-variant mb-4">Navigating the nuances of multi-stakeholder requirements while maintaining a cohesive creative vision was the primary friction point.</p>
+<div class="p-4 bg-primary-fixed bg-opacity-20 rounded-lg border border-primary-fixed-dim">
+<p class="text-primary font-bold text-sm uppercase tracking-tighter">Resolution</p>
+<p class="text-on-surface italic mt-1">"Implementing rigorous feedback loops and transparent documentation protocols."</p>
+</div>
+</div>
+<div class="bg-primary text-on-primary p-8 rounded-lg ambient-glow">
+<span class="material-symbols-outlined mb-4 text-3xl">trending_up</span>
+<h2 class="font-headline-md text-headline-md mb-4">Growth Metric</h2>
+<div class="text-5xl font-display-lg mb-2 text-on-primary-container">84%</div>
+<p class="font-label-caps text-label-caps opacity-80 uppercase">Increase in strategic efficiency</p>
+</div>
+</section>
+<!-- Next Steps (Glass Bento) -->
+<section class="md:col-span-12 grid grid-cols-1 md:grid-cols-3 gap-gutter mt-8">
+<div class="glass-card p-8 rounded-lg hover:bg-white transition-all duration-500 cursor-default">
+<div class="text-primary font-display-lg text-4xl mb-4">01.</div>
+<h3 class="font-headline-md text-headline-md mb-3">Refinement</h3>
+<p class="text-on-surface-variant">Polishing existing frameworks to achieve a state of effortless operation and clarity.</p>
+</div>
+<div class="glass-card p-8 rounded-lg hover:bg-white transition-all duration-500 cursor-default">
+<div class="text-primary font-display-lg text-4xl mb-4">02.</div>
+<h3 class="font-headline-md text-headline-md mb-3">Expansion</h3>
+<h3 class="text-on-surface-variant">Integrating emerging methodologies into the core professional toolkit for broader impact.</h3>
+</div>
+<div class="glass-card p-8 rounded-lg hover:bg-white transition-all duration-500 cursor-default">
+<div class="text-primary font-display-lg text-4xl mb-4">03.</div>
+<h3 class="font-headline-md text-headline-md mb-3">Advocacy</h3>
+<p class="text-on-surface-variant">Mentoring others through shared insights and the documentation of learned best practices.</p>
+</div>
+</section>
+<!-- Academic Integrity Section -->
+<section class="md:col-span-12 mt-12">
+<div class="relative overflow-hidden glass-card rounded-lg p-12 border-2 border-primary-fixed-dim">
+
+<div class="relative z-10 flex flex-col md:flex-row items-center gap-12">
+<div class="md:w-1/3">
+<span class="material-symbols-outlined text-primary text-6xl mb-4" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<h2 class="font-headline-lg text-headline-lg">Academic Integrity</h2>
+<p class="text-primary font-label-caps text-label-caps mt-2">A PLEDGE TO EXCELLENCE</p>
+</div>
+<div class="md:w-2/3">
+<blockquote class="font-body-lg text-body-lg text-on-surface italic leading-relaxed border-l-4 border-primary pl-8">
+                                "I hereby commit to the highest standards of academic honesty and intellectual property. Every artifact presented in this portfolio is a testament to my own original thought and research, curated with respect for the global scholarly community and the ethical frameworks that govern our professional practice."
+                            </blockquote>
+<div class="mt-8 flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A close-up of a professional person's hands holding a high-quality fountain pen over a pristine white paper. The lighting is soft and atmospheric, highlighting the texture of the paper and the metallic gleam of the pen. The setting is a minimalist, luxury home office in shades of soft cerulean and white." src="https://www.gstatic.com/labs-code/stitch/stitch-placeholder-300x300.svg"/>
+</div>
+<div>
+<p class="font-button-text text-button-text text-on-surface">Digitally Signed</p>
+<p class="text-label-caps text-label-caps text-on-surface-variant">November 2024</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap bg-surface-container-low border-t border-glass-border">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop space-y-4 md:space-y-0 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md text-primary">
+                Academic Portfolio
+            </div>
+<div class="flex space-x-12">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Institutional Credits</a>
+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">
+                © 2024 Institutional Portfolio. All rights reserved.
+            </div>
+</div>
+</footer>
+<!-- Micro-interactions Script -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.glass-card');
+            
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            cards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'all 0.8s cubic-bezier(0.16, 1, 0.3, 1)';
+                observer.observe(card);
+            });
+        });
+    </script>
+</body></html>

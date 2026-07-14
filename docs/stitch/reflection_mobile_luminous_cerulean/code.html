@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reflection | Academic Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#dfeaef",
+                    "primary-fixed-dim": "#adc6ff",
+                    "glass-border": "rgba(255, 255, 255, 0.6)",
+                    "surface-variant": "#d9e4e9",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#095bbf",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#c5d7e4",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#d8e2ff",
+                    "surface-dim": "#d1dce0",
+                    "on-surface-variant": "#424753",
+                    "glass-surface": "rgba(255, 255, 255, 0.4)",
+                    "tertiary": "#364651",
+                    "on-secondary-fixed-variant": "#494737",
+                    "inverse-primary": "#adc6ff",
+                    "on-secondary-fixed": "#1d1c0e",
+                    "on-primary-container": "#c3d4ff",
+                    "inverse-on-surface": "#e7f3f7",
+                    "primary": "#00418f",
+                    "surface": "#f1fbff",
+                    "secondary-fixed-dim": "#cac7b2",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#384953",
+                    "secondary-fixed": "#e7e3cd",
+                    "surface-container": "#e4f0f4",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#656351",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#4d5e69",
+                    "secondary-container": "#e4e0ca",
+                    "secondary": "#615f4d",
+                    "outline-variant": "#c2c6d5",
+                    "tertiary-fixed-dim": "#b7c9d5",
+                    "outline": "#727784",
+                    "surface-bright": "#f1fbff",
+                    "on-primary-fixed": "#001a41",
+                    "primary-container": "#0058bc",
+                    "error": "#ba1a1a",
+                    "on-error": "#ffffff",
+                    "luminous-glow": "#B3E5FC",
+                    "inverse-surface": "#283236",
+                    "on-tertiary-fixed": "#0c1d27",
+                    "surface-container-highest": "#d9e4e9",
+                    "background": "#f1fbff",
+                    "tertiary-fixed": "#d3e5f2",
+                    "on-surface": "#131d21",
+                    "on-background": "#131d21",
+                    "on-primary-fixed-variant": "#004494",
+                    "deep-ink": "#2D3436",
+                    "surface-container-low": "#eaf5fa"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-desktop": "80px",
+                    "section-gap": "120px",
+                    "margin-mobile": "20px",
+                    "container-max": "1440px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Manrope"],
+                    "button-text": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-lg": ["Manrope"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "button-text": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 40px 80px rgba(9, 91, 191, 0.08);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f1fbff;
+            background-image: radial-gradient(at 0% 0%, rgba(179, 229, 252, 0.15) 0px, transparent 50%),
+                              radial-gradient(at 100% 100%, rgba(9, 91, 191, 0.05) 0px, transparent 50%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="font-body-md text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar (Fixed Mobile Header) -->
+<nav class="fixed top-0 w-full z-50 backdrop-blur-xl bg-glass-surface border-b border-glass-border">
+<div class="flex justify-between items-center px-5 py-4">
+<span class="font-headline-md text-headline-md font-bold text-primary">Academic Portfolio</span>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary text-3xl">account_circle</button>
+</div>
+</div>
+<!-- Mobile Horizontal Scroll Nav -->
+<div class="flex overflow-x-auto no-scrollbar px-5 pb-3 gap-6">
+<a class="text-on-surface-variant whitespace-nowrap font-label-caps text-label-caps hover:text-primary transition-colors" href="#">Overview</a>
+<a class="text-on-surface-variant whitespace-nowrap font-label-caps text-label-caps hover:text-primary transition-colors" href="#">Assignments</a>
+<a class="text-on-surface-variant whitespace-nowrap font-label-caps text-label-caps hover:text-primary transition-colors" href="#">Evidence</a>
+<a class="text-on-surface-variant whitespace-nowrap font-label-caps text-label-caps hover:text-primary transition-colors" href="#">Rubric</a>
+<a class="text-primary border-b-2 border-primary pb-1 whitespace-nowrap font-label-caps text-label-caps" href="#">Reflection</a>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-32 pb-24 px-5 max-w-md mx-auto">
+<!-- Narrative Header -->
+<header class="mb-12">
+<div class="flex items-center gap-2 mb-4">
+<span class="bg-primary-fixed text-on-primary-fixed px-3 py-1 rounded-full font-label-caps text-[10px] tracking-widest">FINAL SUBMISSION</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-on-surface leading-tight mb-6">Personal Synthesis &amp; Growth</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                Reflecting on the semester’s evolution from abstract theory to tangible execution in the Academic Portfolio program.
+            </p>
+</header>
+<!-- Vertical Narrative Sections -->
+<section class="space-y-12 relative">
+<!-- Connecting Line (Vertical) -->
+<div class="absolute left-6 top-8 bottom-8 w-[1px] bg-outline-variant opacity-30 z-0"></div>
+<!-- Milestone 1 -->
+<div class="relative z-10 pl-12">
+<div class="absolute left-4 top-4 w-4 h-4 rounded-full border-4 border-surface bg-primary ring-4 ring-primary-fixed"></div>
+<div class="glass-card p-6 rounded-lg">
+<span class="font-label-caps text-label-caps text-primary mb-2 block">PHASE 01: IDEATION</span>
+<h3 class="font-headline-md text-2xl mb-4">The Conceptual Spark</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">
+                        In the initial stages of the project, my primary challenge was balancing the ethereal aesthetic requirements with accessible UI patterns. The "glassmorphism" concept felt risky, but it eventually defined the identity.
+                    </p>
+<div class="w-full h-48 rounded-lg overflow-hidden relative mb-4">
+<img class="w-full h-full object-cover" data-alt="A sophisticated digital mood board with swatches of cerulean blue, frosted glass textures, and minimalist editorial typography layout. The mood is calm, professional, and high-end, reflecting a premium design process with soft atmospheric lighting." src="https://www.gstatic.com/labs-code/stitch/stitch-placeholder-300x300.svg"/>
+</div>
+</div>
+</div>
+<!-- Milestone 2 -->
+<div class="relative z-10 pl-12">
+<div class="absolute left-4 top-4 w-4 h-4 rounded-full border-4 border-surface bg-primary ring-4 ring-primary-fixed"></div>
+<div class="glass-card p-6 rounded-lg">
+<span class="font-label-caps text-label-caps text-primary mb-2 block">PHASE 02: PIVOT</span>
+<h3 class="font-headline-md text-2xl mb-4">Overcoming Complexity</h3>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+                        During mid-term reviews, I realized the cognitive load was too high. I pivoted to a "Fluid-Fixed" layout, ensuring that while the background was expansive, the interaction points remained centered and grounded.
+                    </p>
+<blockquote class="border-l-4 border-primary pl-4 py-2 italic text-on-surface-variant">
+                        "The design is not just what it looks like; it's how it feels to navigate through the light."
+                    </blockquote>
+</div>
+</div>
+<!-- Milestone 3 -->
+<div class="relative z-10 pl-12">
+<div class="absolute left-4 top-4 w-4 h-4 rounded-full border-4 border-surface bg-primary ring-4 ring-primary-fixed"></div>
+<div class="glass-card p-6 rounded-lg">
+<span class="font-label-caps text-label-caps text-primary mb-2 block">PHASE 03: SYNTHESIS</span>
+<h3 class="font-headline-md text-2xl mb-4">The Technical Bloom</h3>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+                        Mastering the Tailwind theme configuration allowed me to create a truly cohesive ecosystem. Every token serves a purpose, creating a sense of weightlessness.
+                    </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="h-24 rounded-lg bg-surface-container-high flex flex-col justify-center items-center p-2 text-center">
+<span class="material-symbols-outlined text-primary mb-1">palette</span>
+<span class="text-[10px] font-label-caps">HARMONY</span>
+</div>
+<div class="h-24 rounded-lg bg-surface-container-high flex flex-col justify-center items-center p-2 text-center">
+<span class="material-symbols-outlined text-primary mb-1">speed</span>
+<span class="text-[10px] font-label-caps">EFFICIENCY</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Academic Integrity Pledge -->
+<section class="mt-20">
+<div class="glass-card p-8 rounded-lg border-primary-fixed ring-1 ring-primary/10">
+<div class="flex items-center gap-3 mb-6 text-primary">
+<span class="material-symbols-outlined">verified_user</span>
+<h2 class="font-headline-md text-xl">Integrity Pledge</h2>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6 leading-relaxed">
+                    I hereby certify that this reflection and all associated evidence submitted within the Academic Portfolio portfolio are my original work, developed in adherence to the institutional guidelines of professional ethics.
+                </p>
+<div class="space-y-4">
+<div class="flex items-center gap-3 p-3 bg-surface rounded-md border border-outline-variant/30">
+<input class="w-5 h-5 rounded text-primary focus:ring-primary border-outline-variant" id="pledge-check" type="checkbox"/>
+<label class="text-sm font-semibold text-on-surface" for="pledge-check">I affirm this statement</label>
+</div>
+<div class="pt-4 border-t border-glass-border">
+<p class="text-[10px] font-label-caps text-on-surface-variant uppercase mb-1">Electronic Signature</p>
+<p class="font-display-lg-mobile text-2xl text-primary opacity-60 italic">Alex Rivera</p>
+<p class="text-[10px] font-label-caps text-on-surface-variant opacity-40">Date: November 24, 2024</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Action Button -->
+<div class="mt-12 flex flex-col gap-4">
+<button class="bg-primary text-on-primary py-4 px-8 rounded-full font-button-text text-button-text shadow-lg active:scale-95 transition-transform">
+                Submit Final Reflection
+            </button>
+<button class="bg-glass-surface text-primary border border-primary/20 py-4 px-8 rounded-full font-button-text text-button-text active:scale-95 transition-transform backdrop-blur-md">
+                Download PDF Archive
+            </button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-20 bg-surface-container-low border-t border-glass-border">
+<div class="px-5 flex flex-col items-center space-y-8">
+<span class="font-headline-md text-headline-md text-primary">Academic Portfolio</span>
+<nav class="flex flex-wrap justify-center gap-6">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" href="#">Credits</a>
+</nav>
+<p class="text-[10px] font-label-caps text-on-surface-variant opacity-60 text-center uppercase tracking-[0.2em]">
+                © 2024 Institutional Portfolio. All rights reserved.
+            </p>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for checkbox
+        const checkbox = document.getElementById('pledge-check');
+        const submitBtn = document.querySelector('button.bg-primary');
+        
+        checkbox.addEventListener('change', () => {
+            if (checkbox.checked) {
+                submitBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+                submitBtn.classList.add('hover:opacity-90');
+            } else {
+                submitBtn.classList.add('opacity-50', 'cursor-not-allowed');
+            }
+        });
+
+        // Initialize state
+        submitBtn.classList.add('opacity-50', 'cursor-not-allowed', 'transition-all');
+    </script>
+</body></html>

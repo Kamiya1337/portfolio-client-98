@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Evidence | Academic Portfolio</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#dfeaef",
+                    "primary-fixed-dim": "#adc6ff",
+                    "glass-border": "rgba(255, 255, 255, 0.6)",
+                    "surface-variant": "#d9e4e9",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#095bbf",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#c5d7e4",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#d8e2ff",
+                    "surface-dim": "#d1dce0",
+                    "on-surface-variant": "#424753",
+                    "glass-surface": "rgba(255, 255, 255, 0.4)",
+                    "tertiary": "#364651",
+                    "on-secondary-fixed-variant": "#494737",
+                    "inverse-primary": "#adc6ff",
+                    "on-secondary-fixed": "#1d1c0e",
+                    "on-primary-container": "#c3d4ff",
+                    "inverse-on-surface": "#e7f3f7",
+                    "primary": "#00418f",
+                    "surface": "#f1fbff",
+                    "secondary-fixed-dim": "#cac7b2",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#384953",
+                    "secondary-fixed": "#e7e3cd",
+                    "surface-container": "#e4f0f4",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#656351",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#4d5e69",
+                    "secondary-container": "#e4e0ca",
+                    "secondary": "#615f4d",
+                    "outline-variant": "#c2c6d5",
+                    "tertiary-fixed-dim": "#b7c9d5",
+                    "outline": "#727784",
+                    "surface-bright": "#f1fbff",
+                    "on-primary-fixed": "#001a41",
+                    "primary-container": "#0058bc",
+                    "error": "#ba1a1a",
+                    "on-error": "#ffffff",
+                    "luminous-glow": "#B3E5FC",
+                    "inverse-surface": "#283236",
+                    "on-tertiary-fixed": "#0c1d27",
+                    "surface-container-highest": "#d9e4e9",
+                    "background": "#f1fbff",
+                    "tertiary-fixed": "#d3e5f2",
+                    "on-surface": "#131d21",
+                    "on-background": "#131d21",
+                    "on-primary-fixed-variant": "#004494",
+                    "deep-ink": "#2D3436",
+                    "surface-container-low": "#eaf5fa"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-desktop": "80px",
+                    "section-gap": "120px",
+                    "margin-mobile": "20px",
+                    "container-max": "1440px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Manrope"],
+                    "button-text": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-lg": ["Manrope"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "button-text": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #f1fbff;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+        .ambient-glow {
+            box-shadow: 0 40px 80px rgba(9, 91, 191, 0.08);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #00418f 0%, #0058bc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-mesh {
+            background-color: #f1fbff;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(179, 229, 252, 0.3) 0, transparent 50%), 
+                radial-gradient(at 100% 0%, rgba(216, 226, 255, 0.3) 0, transparent 50%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-mesh min-h-screen font-body-md text-on-surface overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 backdrop-blur-xl bg-glass-surface border-b border-glass-border shadow-[0_40px_80px_rgba(9,91,191,0.08)]">
+<div class="flex justify-between items-center px-5 py-4">
+<h1 class="font-headline-md text-[24px] font-bold text-primary">Academic Portfolio</h1>
+<div class="flex items-center space-x-4">
+<button class="material-symbols-outlined text-primary p-2">account_circle</button>
+</div>
+</div>
+<!-- Mobile Tab Switcher -->
+<nav class="flex justify-around px-2 pb-1">
+<a class="font-label-caps text-label-caps px-2 pb-2 text-on-surface-variant hover:text-primary transition-colors" href="#">Overview</a>
+<a class="font-label-caps text-label-caps px-2 pb-2 text-on-surface-variant hover:text-primary transition-colors" href="#">Assignments</a>
+<a class="font-label-caps text-label-caps px-2 pb-2 text-primary border-b-2 border-primary" href="#">Evidence</a>
+<a class="font-label-caps text-label-caps px-2 pb-2 text-on-surface-variant hover:text-primary transition-colors" href="#">Rubric</a>
+</nav>
+</header>
+<main class="pt-32 pb-24 px-5 max-w-lg mx-auto">
+<!-- Page Header -->
+<section class="mb-10 text-center">
+<span class="font-label-caps text-label-caps text-primary bg-primary/5 px-4 py-1 rounded-full mb-4 inline-block">Portfolio Artifacts</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-3">Supporting Evidence</h2>
+<p class="text-on-surface-variant font-body-md leading-relaxed">
+                A curated selection of documents, media, and digital assets validating your institutional achievements.
+            </p>
+</section>
+<!-- Search & Filter -->
+<div class="mb-8 flex gap-3">
+<div class="flex-1 glass-card rounded-full px-4 py-2 flex items-center gap-3">
+<span class="material-symbols-outlined text-outline text-[20px]">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-md w-full placeholder:text-outline" placeholder="Search evidence..." type="text"/>
+</div>
+<button class="glass-card w-11 h-11 rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</div>
+<!-- Evidence Stack -->
+<div class="space-y-6">
+<!-- Item 1: PDF -->
+<div class="glass-card ambient-glow rounded-lg p-6 group active:scale-95 transition-all duration-300">
+<div class="flex items-start gap-4">
+<div class="w-14 h-14 bg-error-container rounded-lg flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-error-container text-[32px]">picture_as_pdf</span>
+</div>
+<div class="flex-1 overflow-hidden">
+<h3 class="font-button-text text-on-surface text-lg truncate">Final_Thesis_Revision_2024.pdf</h3>
+<p class="text-on-surface-variant text-sm mb-3">Academic Research • 12.4 MB</p>
+<div class="flex items-center gap-2">
+<span class="font-label-caps text-[10px] bg-surface-container-high px-2 py-0.5 rounded text-primary">RESEARCH</span>
+<span class="font-label-caps text-[10px] bg-surface-container-high px-2 py-0.5 rounded text-primary">GRADUATE</span>
+</div>
+</div>
+<button class="material-symbols-outlined text-outline">more_vert</button>
+</div>
+<div class="mt-6 flex gap-3">
+<button class="flex-1 bg-primary text-on-primary py-2.5 rounded-full font-button-text flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                        Download
+                    </button>
+<button class="w-12 h-11 border border-primary/20 rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</div>
+</div>
+<!-- Item 2: Image -->
+<div class="glass-card ambient-glow rounded-lg p-6 group active:scale-95 transition-all duration-300">
+<div class="flex items-start gap-4 mb-4">
+<div class="w-14 h-14 bg-secondary-container rounded-lg flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container text-[32px]">image</span>
+</div>
+<div class="flex-1 overflow-hidden">
+<h3 class="font-button-text text-on-surface text-lg truncate">Design_System_Architecture.png</h3>
+<p class="text-on-surface-variant text-sm">Visual Artifact • 4.2 MB</p>
+</div>
+<button class="material-symbols-outlined text-outline">more_vert</button>
+</div>
+<!-- Image Preview -->
+<div class="w-full h-40 rounded-lg overflow-hidden mb-4 border border-glass-border">
+<div class="w-full h-full bg-cover bg-center" data-alt="A sophisticated architectural diagram of a modern user interface design system, showing color palettes, typography hierarchies, and grid systems in a professional, ethereal light-mode style. The image features soft cerulean and crisp white tones with glassmorphism effects and clean lines." style="background-image: url('https://www.gstatic.com/labs-code/stitch/stitch-placeholder-300x300.svg')"></div>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 bg-primary text-on-primary py-2.5 rounded-full font-button-text flex items-center justify-center gap-2">
+                        View Full Screen
+                    </button>
+</div>
+</div>
+<!-- Item 3: Drive Link -->
+<div class="glass-card ambient-glow rounded-lg p-6 group active:scale-95 transition-all duration-300">
+<div class="flex items-start gap-4">
+<div class="w-14 h-14 bg-surface-container-high rounded-lg flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[32px]">add_to_drive</span>
+</div>
+<div class="flex-1 overflow-hidden">
+<h3 class="font-button-text text-on-surface text-lg truncate">Collaborative_Survey_Results</h3>
+<p class="text-on-surface-variant text-sm mb-3">Google Drive Folder • External Link</p>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]">group</span>
+<span class="text-xs font-label-caps">SHARED WITH 12 PEOPLE</span>
+</div>
+</div>
+<button class="material-symbols-outlined text-outline">more_vert</button>
+</div>
+<button class="mt-6 w-full border border-primary/20 text-primary py-2.5 rounded-full font-button-text flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+                    Open in Drive
+                </button>
+</div>
+<!-- Item 4: Doc -->
+<div class="glass-card ambient-glow rounded-lg p-6 group active:scale-95 transition-all duration-300">
+<div class="flex items-start gap-4">
+<div class="w-14 h-14 bg-tertiary-fixed rounded-lg flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-[32px]">description</span>
+</div>
+<div class="flex-1 overflow-hidden">
+<h3 class="font-button-text text-on-surface text-lg truncate">Internship_Feedback_Memo.docx</h3>
+<p class="text-on-surface-variant text-sm mb-1">Documentation • 85 KB</p>
+<p class="text-[10px] text-outline font-label-caps uppercase">Modified 2 days ago</p>
+</div>
+<button class="material-symbols-outlined text-outline">more_vert</button>
+</div>
+<div class="mt-6 flex gap-3">
+<button class="flex-1 bg-primary text-on-primary py-2.5 rounded-full font-button-text">
+                        Download
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Contextual FAB -->
+<button class="fixed bottom-28 right-6 w-14 h-14 bg-primary text-on-primary rounded-full shadow-lg flex items-center justify-center transition-transform active:scale-90 z-40">
+<span class="material-symbols-outlined text-[28px]">add</span>
+</button>
+<!-- Footer / Bottom Navigation Pivot -->
+<footer class="fixed bottom-0 w-full bg-surface-container-low border-t border-glass-border py-4 px-6 z-50">
+<div class="flex justify-between items-center max-w-lg mx-auto">
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined">folder_shared</span>
+<span class="font-label-caps text-[10px]">EVIDENCE</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="font-label-caps text-[10px]">MESSAGES</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60">
+<span class="material-symbols-outlined">notifications</span>
+<span class="font-label-caps text-[10px]">ALERTS</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-caps text-[10px]">CONFIG</span>
+</div>
+</div>
+</footer>
+<!-- Subtle Background Elements -->
+<div class="fixed top-1/4 -right-20 w-64 h-64 bg-primary-fixed opacity-20 blur-[100px] pointer-events-none -z-10"></div>
+<div class="fixed bottom-1/4 -left-20 w-80 h-80 bg-luminous-glow opacity-30 blur-[120px] pointer-events-none -z-10"></div>
+<script>
+        // Simple Interaction Feedback
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('touchstart', () => {
+                card.style.transform = 'scale(0.98)';
+            });
+            card.addEventListener('touchend', () => {
+                card.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body></html>
